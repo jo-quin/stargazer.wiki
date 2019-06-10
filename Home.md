@@ -23,6 +23,19 @@ Timetable:
 * Features off our app
 * MVP
 
+For our first MVP which should be ready for Wednesday afternoon we decided to have a handheld mode and be able to see one star on the screen.
+This will set a good base to build on top the rest of the features.
+
+The features be would like our app to have are the following:
+
+   * Headset enable AR app.
+   * Display name of star when centered in AR view
+   * Display "look up" instructions
+
+We decided to use Quick and Nimble as test frameworks. Looks like we will need to use a dependency manager to use Nimble with Quick. Carthage seems to be the most popular option for dependency managers.
+
+We will use SwiftLint as linter.
+
 ---
 
 #### <a name="week1Tuesday">Week 1, Tuesday, Morning</a> 
