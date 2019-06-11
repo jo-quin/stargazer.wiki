@@ -1,6 +1,6 @@
 #### <a name="week1Tuesday">Week 1, Tuesday, Morning</a> 
 
-## Standup
+### Standup
 Day 2 kick-started with a stand-up in which the following was highlighted:
 
 * Discussed using Xcode Server for CI/CD. Need to research into how it works and if we can use it.
