@@ -9,6 +9,15 @@ Below is a record of our processes and learning throughout the final engineering
 #### <a name="week1Tuesday">Week 1, Tuesday, Morning</a> 
 
 ---
+
+#### <a name="week1Tuesday">Week 1, Tuesday, Afternoon</a> 
+
+---
+
+#### Retrospective 
+
+---
+
 #### <a name="week1Wednesday">Week 1, Wednesday, Morning</a>
 
 ---
