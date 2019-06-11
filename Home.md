@@ -2,9 +2,9 @@
 
 Below is a record of our processes and learning throughout the final engineering project.
 
-
-## Standups
 #### <a name="week1Monday">Week 1, Monday</a> 
+
+## Standup
 The 2 week project was kick-started with a stand-up in which the following goals were decided:
 
 Timetable:
@@ -43,6 +43,21 @@ We will use SwiftLint as linter.
 
 #### <a name="week1Tuesday">Week 1, Tuesday, Morning</a> 
 
+## Standup
+Day 2 kick-started with a stand-up in which the following was highlighted:
+
+* Discussed using Xcode Server for CI/CD. Need to research into how it works and if we can use it.
+* Set up the project environment.
+* Ruled out Sky Map API for now due to time based on our estimations.
+* Resources listed to use to assist with learning about AR.
+* Testing - Quick and Nimble. Carthage has been run and experimented with.
+* Xcode can run the tests.
+
+### Tasks
+(Project Set Up)
+* Spend this morning finding best way to set up the project. 
+* Research using resources saved detailing how to use Augmented Reality and location services.
+* Research Xcode Server for CI/CD.
 ---
 
 #### Week 1, Tuesday, Afternoon
