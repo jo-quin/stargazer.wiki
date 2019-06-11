@@ -1,3 +1,5 @@
+#### <a name="week1Monday">Week 1, Monday</a> 
+
 ## Standup
 The 2 week project was kick-started with a stand-up in which the following goals were decided:
 
