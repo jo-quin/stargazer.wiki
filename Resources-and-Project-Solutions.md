@@ -14,6 +14,8 @@ This page has been created to record the resources used to assist with project s
 
 [RayWenderLich](https://www.raywenderlich.com/960290-ios-unit-testing-and-ui-testing-tutorial) - IOS Testing.
 
+[Appcoda](https://www.appcoda.com/learnswift/) - 30 Chapters to Learn Swift
+
 
 
 
