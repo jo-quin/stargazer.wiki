@@ -19,6 +19,9 @@ Day 2 kick-started with a stand-up in which the following was highlighted:
 
 #### Week 1, Tuesday, Afternoon
 
+* Installed [Carthage dependency manager](https://github.com/Carthage/Carthage).
+* Installed [Quick](https://github.com/Quick/Quick) (a BDD testing framework) and [Nimble](https://github.com/Quick/Nimble) (a matcher framework) using Carthage. This will allow us to write more readable tests than in XCode's native XCTest framework.
+
 ---
 
 #### Retrospective 
