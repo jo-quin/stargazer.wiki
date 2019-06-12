@@ -11,6 +11,12 @@
 * Keep hustling.
 ---
 
+### Lunch Check-In
+* Placed static image on vertical grid and persists after closing/reopening.
+* Next step to have a vertical grid with static image (ceiling/black background representing sky at night).
+* Replace the image with a planet/sphere etc.
+* Add the example code to stargazer repository / view controller.
+
 #### Week 1, Wednesday, Afternoon
 
 ---
