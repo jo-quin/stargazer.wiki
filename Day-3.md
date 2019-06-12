@@ -18,6 +18,8 @@
 * Add the example code to stargazer repository / view controller.
 
 #### Week 1, Wednesday, Afternoon
+
+### Standup
 Our aim this afternoon will be to:
 * Add the code to stargazer project and push to Github once working.
 * Find a way to position the image by hardcoding coordinates.
