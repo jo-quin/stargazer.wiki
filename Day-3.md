@@ -18,6 +18,10 @@
 * Add the example code to stargazer repository / view controller.
 
 #### Week 1, Wednesday, Afternoon
+Our aim this afternoon will be to:
+* Add the code to stargazer project and push to Github once working.
+* Find a way to position the image by hardcoding coordinates.
+* Add a background so you see night sky (maybe for MVP just a black background).
 
 ---
 
