@@ -18,5 +18,18 @@ This page has been created to record the resources used to assist with project s
 
 [Codeandco](https://medium.com/codeandco/building-an-iphone-ar-museum-app-in-ios-11-with-apples-arkit-image-recognition-b07febd90a91) - Building an iphone AR museum app
 
+[Travis CI with iOS](https://www.objc.io/issues/6-build-tools/travis-ci/)
+
+[Dynamic Objects in AR](https://medium.com/@jilsco9/ar-you-ready-for-the-future-part-2-dynamic-objects-in-arkit-for-ios-2934e24898cd?sk=b8700558d44633cd94d0e5f7079599b6)
+
+[Star Information](http://astropixels.com/stars/brightstars.html)
+
+[Plane Detection](https://www.appcoda.com/arkit-horizontal-plane/)
+
+[Place Text with SceneKit](https://stackoverflow.com/questions/41066865/how-to-place-text-in-the-certain-position-when-using-scenekit)
+
+[Add Material to Node](https://stackoverflow.com/questions/43337525/in-scenekit-how-do-i-add-a-material-to-my-scnnode-that-has-scnplane-geometry/43358017)
+
+[Background Image to SCNScene](https://stackoverflow.com/questions/31994834/adding-background-image-to-scnscene)
 
 
