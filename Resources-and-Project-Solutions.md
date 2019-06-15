@@ -30,6 +30,6 @@ This page has been created to record the resources used to assist with project s
 
 [Add Material to Node](https://stackoverflow.com/questions/43337525/in-scenekit-how-do-i-add-a-material-to-my-scnnode-that-has-scnplane-geometry/43358017) - Wrap texture/material to spheres.
 
-[Background Image to SCNScene](https://stackoverflow.com/questions/31994834/adding-background-image-to-scnscene) - add a background to the app (research).
+[Background Image to SCNScene](https://stackoverflow.com/questions/31994834/adding-background-image-to-scnscene) - Add a background to the app (research).
 
 
